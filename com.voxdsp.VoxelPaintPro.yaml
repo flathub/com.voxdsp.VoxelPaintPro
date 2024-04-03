@@ -24,4 +24,4 @@ modules:
     sources:
       - type: git
         url: https://github.com/mrbid/voxelpaintpro.git
-        commit: 1a14015c33a531a976ef2f1b8a0f7d7c13ba670d
+        commit: 39b84b6de7a99fd5f8b210c6c7af46603f3f6bf1
