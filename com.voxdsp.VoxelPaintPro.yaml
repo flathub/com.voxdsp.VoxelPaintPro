@@ -1,6 +1,6 @@
 app-id: com.voxdsp.VoxelPaintPro
 runtime: org.freedesktop.Platform
-runtime-version: '23.08'
+runtime-version: '25.08'
 sdk: org.freedesktop.Sdk
 command: voxelpaintpro
 rename-icon: voxelpaintpro
@@ -24,4 +24,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/mrbid/voxelpaintpro.git
-        commit: 43cd255f7aacb4f2418047387fc4346b9f1e7bca
+        # The latest commit from the repository
+        commit: c82f4b0257fd5af90e10e1f378a73de96a310265
